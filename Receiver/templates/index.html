@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script type="text/javascript" src="{{ url_for('static', filename = 'jquery.min.js') }}"></script>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename = 'style.css') }}">
+    <title>Home</title>
+</head>
+<body>
+    <div>
+        <h1>Temperatures</h1>
+    </div>
+
+    <div class="table">
+        <div class="row header">
+            <div class="cell">Sensore</div>
+            <div class="cell">Temperatura</div>
+            <div class="cell">Timestamp</div>
+        </div>
+        <div id="data-rows"></div>
+    </div>
+
+    <script type="text/javascript" src="{{ url_for('static', filename = 'index.js') }}">
+    </script>
+</body>
+</html>
